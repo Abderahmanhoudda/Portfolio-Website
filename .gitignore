@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Caches & tooling
+*.tsbuildinfo
+coverage/
+test-results/
+playwright-report/
+*.log
+logs/
+
+# Editor / OS files
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json

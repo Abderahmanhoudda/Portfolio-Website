@@ -1,0 +1,55 @@
+/* Portfolio design tokens — midnight editorial technology. */
+
+:root {
+  /* Surfaces */
+  --bg: #080b14;
+  --bg-soft: #0b1020;
+  --surface: #111829;
+  --surface-2: #151e33;
+  --surface-3: #1a2440;
+  --border: #24304a;
+  --border-strong: #344260;
+
+  /* Text */
+  --text: #f8fafc;
+  --muted: #9aa8bd;
+  --text-dim: #cbd5e1;
+
+  /* Accents */
+  --accent: #4f8cff;
+  --accent-2: #8b5cf6;
+  --success: #34d399;
+  --focus: #93c5fd;
+
+  /* Typography */
+  --font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-display: 'Space Grotesk', var(--font-sans);
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Layout */
+  --container: 1160px;
+  --header-h: 72px;
+
+  /* Spacing */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 24px;
+  --sp-6: 32px;
+  --sp-7: 48px;
+  --sp-8: 64px;
+  --sp-9: 96px;
+
+  /* Shape */
+  --radius-sm: 8px;
+  --radius: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --shadow-sm: 0 8px 24px rgba(0, 0, 0, 0.22);
+  --shadow-md: 0 18px 46px rgba(0, 0, 0, 0.3);
+
+  /* Motion */
+  --speed: 220ms;
+  --ease: cubic-bezier(0.2, 0.7, 0.3, 1);
+}
