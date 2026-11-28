@@ -103,8 +103,12 @@ Project screenshots were copied and resized from the source projects' own `scree
 - SmartCV AI is local and unpublished; no demo URL is shown.
 - No backend or analytics; the site is static and deployable to any static host.
 - No license file is included because none was requested.
-- This project has not been published or deployed; it awaits review and explicit approval.
+- The Vercel alias `portfolio-website-abderahman-houdda.vercel.app` is currently protected by SSO; use the public URL below.
 
-## Git
+## Git and deployment
 
-No repository has been created or published for this portfolio website. No commits or pushes were performed.
+- Repository: [Abderahmanhoudda/Portfolio-Website](https://github.com/Abderahmanhoudda/Portfolio-Website)
+- Production branch: `main`
+- Public deployment: [https://portfolio-website-five-blush-74.vercel.app](https://portfolio-website-five-blush-74.vercel.app)
+- Hosting: Vercel Hobby (free)
+- Automatic deployments from `main` are enabled.
