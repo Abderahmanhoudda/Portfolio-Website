@@ -6,6 +6,7 @@ import Hero from './components/Hero'
 import Journey from './components/Journey'
 import Projects from './components/Projects'
 import Skills from './components/Skills'
+import TaglineReveal from './components/TaglineReveal'
 
 export default function App() {
   return (
@@ -15,6 +16,7 @@ export default function App() {
       <main id="main" tabIndex={-1}>
         <Hero />
         <About />
+        <TaglineReveal />
         <Skills />
         <Projects />
         <Journey />

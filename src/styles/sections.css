@@ -11,9 +11,35 @@
 }
 
 .hero h1 {
-  font-size: clamp(2.35rem, 5vw, 3.75rem);
-  line-height: 1.06;
+  font-size: clamp(2.25rem, 5vw, 3.75rem);
+  line-height: 1;
   letter-spacing: -0.03em;
+  background: linear-gradient(90deg, #ffffff 0%, #9b9b9b 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.tagline-section {
+  padding-block: var(--sp-8);
+}
+
+.tagline-reveal {
+  max-width: 680px;
+  font-size: clamp(1.875rem, 3.5vw, 3rem);
+  font-weight: 600;
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+
+.tagline-word {
+  opacity: 0.44;
+  transition: opacity var(--speed-move) var(--ease);
+}
+
+.tagline-word--active {
+  opacity: 1;
 }
 
 .hero-role {

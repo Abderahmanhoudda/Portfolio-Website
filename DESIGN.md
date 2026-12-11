@@ -1,56 +1,55 @@
 ---
 version: alpha
 name: Abde-Rahman Portfolio
-description: Midnight architectural editorial design system for a full-stack and AI/ML developer portfolio.
+description: Neutral dark architectural system with Manrope typography, flat surfaces, and hero text gradient.
 colors:
-  primary: "#38bdf8"
-  background: "#090c12"
-  background-soft: "#0e131d"
-  surface: "#121824"
-  surface-alt: "#182030"
-  border: "#1f2937"
-  border-strong: "#334155"
-  text-primary: "#f4f7fb"
-  text-secondary: "#cbd5e1"
-  text-muted: "#94a3b8"
-  accent: "#38bdf8"
-  accent-ink: "#06131f"
+  primary: "#3ab4e8"
+  background: "#000000"
+  background-soft: "#181818"
+  surface: "#181818"
+  surface-alt: "#1f1f1f"
+  border: "#272727"
+  border-strong: "#313131"
+  text-primary: "#ffffff"
+  text-secondary: "#d4d4d4"
+  text-muted: "#a3a3a3"
+  accent: "#3ab4e8"
+  accent-ink: "#000000"
   success: "#34d399"
-  focus: "#7dd3fc"
+  focus: "#67c5ed"
 typography:
   h1:
-    fontFamily: Bricolage Grotesque
+    fontFamily: Manrope
     fontSize: 3.75rem
     fontWeight: 700
-    lineHeight: 1.06
+    lineHeight: 1
     letterSpacing: -0.03em
   h2:
-    fontFamily: Bricolage Grotesque
-    fontSize: 2.35rem
+    fontFamily: Manrope
+    fontSize: 2.25rem
     fontWeight: 600
-    lineHeight: 1.12
+    lineHeight: 1.11
     letterSpacing: -0.025em
   h3:
-    fontFamily: Bricolage Grotesque
+    fontFamily: Manrope
     fontSize: 1.25rem
     fontWeight: 600
-    lineHeight: 1.25
+    lineHeight: 1.4
     letterSpacing: -0.015em
   body-md:
-    fontFamily: IBM Plex Sans
+    fontFamily: Manrope
     fontSize: 1rem
     fontWeight: 400
-    lineHeight: 1.65
+    lineHeight: 1.5
   body-sm:
-    fontFamily: IBM Plex Sans
+    fontFamily: Manrope
     fontSize: 0.875rem
     fontWeight: 400
-    lineHeight: 1.55
+    lineHeight: 1.43
 rounded:
-  xs: 4px
   sm: 8px
   md: 12px
-  lg: 18px
+  lg: 16px
   full: 999px
 spacing:
   xs: 4px
@@ -63,20 +62,12 @@ spacing:
 
 ## Overview
 
-**Surface Mode:** Experience + Persuade. A calm, midnight architectural portfolio that brings real built artifacts forward from `y = 0`, keeps chrome restrained, and enforces strict honest documentation with zero fabricated metrics.
+**Surface Mode:** Experience + Persuade. Pure `#000000` canvas and `#181818` elevated surfaces paired with single typeface **Manrope**, floating translucent navigation, and a word-by-word scroll-revealed engineering tagline.
 
 ## Colors
 
-Rooted in a deep obsidian neutral ramp (`#090c12` canvas, `#121824` primary surface, `#182030` elevated surface) paired with a single crisp sky-cyan accent (`#38bdf8`) for primary actions and active states, plus `#34d399` strictly for verified published status text. All body and muted copy maintains WCAG AA contrast (`>= 4.5:1`).
+Flat neutral dark palette (`#000000`, `#181818`, `#1f1f1f`, `#272727`, `#313131`) with a single restrained sky accent (`#3ab4e8`, saturation `< 80%`) and `#FFFFFF -> #9B9B9B` gradient reserved strictly for the hero `<h1>` text.
 
 ## Typography
 
-Two families maximum: **Bricolage Grotesque** for display and section headings (`600`–`700`, tight `-0.025em` to `-0.03em` tracking) and **IBM Plex Sans** for body copy, navigation, and metadata with `font-variant-numeric: tabular-nums` instead of a third monospace costume. Minimum font size above the fold is `0.875rem` (`14px`).
-
-## Components & States
-
-- **Header:** Sticky single-line navigation (`Home`, `About`, `Skills`, `Projects`, `Contact`), social links, and an accessible Escape-dismissible mobile drawer.
-- **Hero:** Direct editorial framing paired with an interactive featured-artifact preview switcher — zero decorative orbits or KPI strips.
-- **Projects:** Balanced 2×2 grid with an accessible category filter (`All`, `Full-Stack`, `AI & ML`), unoccluded screenshots, inline status labels, and a native light-dismiss `<dialog closedby="any">` preview modal.
-- **Skills & Journey:** Hairline-divided editorial rows (no pill-cloud clutter or orphan grid slots).
-- **States:** Explicit `:hover`, `:focus-visible`, `[aria-selected="true"]`, `[aria-current="page"]`, and `prefers-reduced-motion` handling.
+Single typeface **Manrope** across Tailwind scale steps (`14px`, `16px`, `20px`, `36px`, `60px`), `tabular-nums`, `text-wrap: balance` on headings, and `text-wrap: pretty` on body copy.

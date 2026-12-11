@@ -1,42 +1,42 @@
-/* Portfolio design tokens — midnight architectural editorial. */
+/* Portfolio design tokens — neutral architectural dark system (Manrope). */
 
 :root {
   /* Surfaces */
-  --bg: #090c12;
-  --bg-soft: #0e131d;
-  --surface: #121824;
-  --surface-2: #182030;
-  --border: rgba(226, 232, 240, 0.1);
-  --border-strong: rgba(226, 232, 240, 0.22);
+  --bg: #000000;
+  --bg-soft: #181818;
+  --surface: #181818;
+  --surface-2: #1f1f1f;
+  --border: #272727;
+  --border-strong: #313131;
 
   /* Text */
-  --text: #f4f7fb;
-  --text-dim: #cbd5e1;
-  --muted: #94a3b8;
+  --text: #ffffff;
+  --text-dim: #d4d4d4;
+  --muted: #a3a3a3;
 
-  /* Accent */
-  --accent: #38bdf8;
-  --accent-hover: #7dd3fc;
-  --accent-ink: #06131f;
-  --accent-soft: rgba(56, 189, 248, 0.12);
+  /* Accent (saturation < 80%) */
+  --accent: #3ab4e8;
+  --accent-hover: #67c5ed;
+  --accent-ink: #000000;
+  --accent-soft: rgba(58, 180, 232, 0.12);
   --success: #34d399;
-  --focus: #7dd3fc;
+  --focus: #67c5ed;
 
-  /* Typography — max 2 families */
-  --font-display: 'Bricolage Grotesque', system-ui, -apple-system, sans-serif;
-  --font-sans: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  /* Typography — single typeface */
+  --font-display: 'Manrope', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Manrope', system-ui, -apple-system, sans-serif;
 
-  /* Type scale below hero (3 body tiers + h2) */
-  --text-heading: 2.35rem;
+  /* Tailwind scale steps */
+  --text-heading: 2.25rem;
   --text-subhead: 1.25rem;
   --text-body: 1rem;
   --text-sm: 0.875rem;
 
   /* Layout */
-  --container: 1140px;
-  --header-h: 68px;
+  --container: 1200px;
+  --header-h: 64px;
 
-  /* Spacing (4px / 8px scale) */
+  /* Spacing (approved scale) */
   --sp-1: 4px;
   --sp-2: 8px;
   --sp-3: 12px;
@@ -45,16 +45,17 @@
   --sp-6: 32px;
   --sp-7: 48px;
   --sp-8: 64px;
-  --sp-9: 84px;
+  --sp-9: 80px;
 
   /* Shape */
   --radius-sm: 8px;
   --radius: 12px;
-  --radius-lg: 18px;
-  --shadow-sm: 0 8px 24px rgba(0, 0, 0, 0.24);
-  --shadow-md: 0 20px 44px rgba(0, 0, 0, 0.36);
+  --radius-lg: 16px;
+  --shadow-sm: 0 8px 24px rgba(0, 0, 0, 0.45);
+  --shadow-md: 0 20px 44px rgba(0, 0, 0, 0.65);
 
   /* Motion */
-  --speed: 180ms;
+  --speed: 300ms;
+  --speed-move: 500ms;
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
 }
