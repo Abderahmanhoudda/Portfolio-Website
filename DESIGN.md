@@ -1,22 +1,22 @@
 ---
 version: alpha
 name: Abde-Rahman Portfolio
-description: Supabase-inspired Emerald & Obsidian Tech design system with Geist and Geist Mono typography, #090D0C/#111614 surfaces, and #10B981/#34D399 emerald accents.
+description: Editorial Indigo Light design system with Geist and Geist Mono typography, #FAFAFA grid canvas, #FFFFFF surfaces, #4F46E5 indigo accents, and spring motion.
 colors:
-  primary: "#10b981"
-  background: "#090d0c"
-  background-soft: "#0e1412"
-  surface: "#111614"
-  surface-alt: "#171d1a"
-  border: "#222b27"
-  border-strong: "#2f3b35"
-  text-primary: "#f8fafc"
-  text-secondary: "#d1d5db"
-  text-muted: "#9ca3af"
-  accent: "#34d399"
-  accent-ink: "#052e16"
-  success: "#34d399"
-  focus: "#34d399"
+  primary: "#4f46e5"
+  background: "#fafafa"
+  background-soft: "#f3f4f6"
+  surface: "#ffffff"
+  surface-alt: "#f3f4f6"
+  border: "#e5e7eb"
+  border-strong: "#d1d5db"
+  text-primary: "#111827"
+  text-secondary: "#374151"
+  text-muted: "#4b5563"
+  accent: "#4f46e5"
+  accent-ink: "#ffffff"
+  success: "#047857"
+  focus: "#4f46e5"
 typography:
   h1:
     fontFamily: Geist

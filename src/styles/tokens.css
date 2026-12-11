@@ -1,27 +1,27 @@
-/* Portfolio design tokens — Obsidian & Emerald Tech (Geist + Geist Mono). */
+/* Portfolio design tokens — Editorial Indigo Light + Spring Motion (Geist + Geist Mono). */
 
 :root {
   /* Surfaces */
-  --bg: #090d0c;
-  --bg-soft: #0e1412;
-  --surface: #111614;
-  --surface-2: #171d1a;
-  --border: #222b27;
-  --border-strong: #2f3b35;
+  --bg: #fafafa;
+  --bg-soft: #f3f4f6;
+  --surface: #ffffff;
+  --surface-2: #f3f4f6;
+  --border: #e5e7eb;
+  --border-strong: #d1d5db;
 
   /* Text */
-  --text: #f8fafc;
-  --text-dim: #d1d5db;
-  --muted: #9ca3af;
+  --text: #111827;
+  --text-dim: #374151;
+  --muted: #4b5563;
 
-  /* Accent (Supabase-inspired emerald & cyan tech highlight) */
-  --accent: #10b981;
-  --accent-hover: #34d399;
-  --accent-ink: #052e16;
-  --accent-text: #34d399;
-  --accent-soft: rgba(16, 185, 129, 0.14);
-  --success: #34d399;
-  --focus: #34d399;
+  /* Accent (Electric Indigo) */
+  --accent: #4f46e5;
+  --accent-hover: #4338ca;
+  --accent-ink: #ffffff;
+  --accent-text: #4f46e5;
+  --accent-soft: rgba(79, 70, 229, 0.09);
+  --success: #047857;
+  --focus: #4f46e5;
 
   /* Typography */
   --font-display: 'Geist', system-ui, -apple-system, sans-serif;
@@ -53,11 +53,12 @@
   --radius-sm: 8px;
   --radius: 12px;
   --radius-lg: 16px;
-  --shadow-sm: 0 4px 16px rgba(17, 17, 17, 0.06);
-  --shadow-md: 0 18px 40px rgba(17, 17, 17, 0.09);
+  --shadow-sm: 0 4px 16px rgba(17, 24, 39, 0.06);
+  --shadow-md: 0 18px 40px rgba(17, 24, 39, 0.08);
 
   /* Motion */
   --speed: 300ms;
-  --speed-move: 500ms;
+  --speed-move: 600ms;
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --spring: cubic-bezier(0.34, 1.56, 0.64, 1);
 }
