@@ -4,7 +4,7 @@ export const PROFILE = {
   name: 'Abde-Rahman Houdda',
   role: 'Full-Stack Developer | AI & Machine Learning Enthusiast',
   intro:
-    'I learn by building complete projects — from responsive interfaces and tested APIs to practical machine-learning tools — and I document what I build.',
+    'I build complete full-stack web applications and practical machine-learning tools, backed by automated tests and honest documentation.',
   github: 'https://github.com/Abderahmanhoudda',
   linkedin: 'https://www.linkedin.com/in/abde-rahman-houdda',
 } as const
@@ -44,10 +44,13 @@ export const SKILL_GROUPS: SkillGroup[] = [
 ]
 
 export type ProjectStatus = 'published' | 'local'
+export type ProjectCategory = 'fullstack' | 'aiml'
 
 export type Project = {
   id: string
   name: string
+  category: ProjectCategory
+  categoryLabel: string
   status: ProjectStatus
   statusLabel: string
   image: string
@@ -63,6 +66,8 @@ export const PROJECTS: Project[] = [
   {
     id: 'taskflow',
     name: 'TaskFlow',
+    category: 'fullstack',
+    categoryLabel: 'Full-Stack',
     status: 'published',
     statusLabel: 'Published',
     image: '/projects/taskflow.webp',
@@ -80,6 +85,8 @@ export const PROJECTS: Project[] = [
   {
     id: 'shopsphere',
     name: 'ShopSphere',
+    category: 'fullstack',
+    categoryLabel: 'Full-Stack',
     status: 'published',
     statusLabel: 'Published',
     image: '/projects/shopsphere.webp',
@@ -98,6 +105,8 @@ export const PROJECTS: Project[] = [
   {
     id: 'smartcv-ai',
     name: 'SmartCV AI',
+    category: 'aiml',
+    categoryLabel: 'AI & ML',
     status: 'local',
     statusLabel: 'Local MVP',
     image: '/projects/smartcv-ai.webp',
@@ -115,6 +124,8 @@ export const PROJECTS: Project[] = [
   {
     id: 'ml-insights',
     name: 'ML Insights',
+    category: 'aiml',
+    categoryLabel: 'AI & ML',
     status: 'published',
     statusLabel: 'Published',
     image: '/projects/ml-insights.webp',

@@ -6,11 +6,9 @@ export default function Contact() {
     <section className="section section-anchor" id="contact" aria-labelledby="contact-title">
       <div className="container contact-panel">
         <div className="section-heading">
-          <p className="eyebrow">05 / Contact</p>
           <h2 id="contact-title">Let's connect.</h2>
           <p className="section-subtitle">
-            I do not include a contact form because no verified submission endpoint is configured.
-            The links below are the direct ways to reach me.
+            Reach out directly on GitHub or LinkedIn. No contact form is used because no submission endpoint is configured.
           </p>
         </div>
         <div className="contact-links">
@@ -20,7 +18,7 @@ export default function Contact() {
             target="_blank"
             rel="noreferrer"
           >
-            <IconGithub size={24} />
+            <IconGithub size={22} />
             <span><strong>GitHub</strong><small>{PROFILE.github}</small></span>
             <span className="sr-only">GitHub profile (opens in a new tab)</span>
             <IconArrow size={18} />
@@ -31,7 +29,7 @@ export default function Contact() {
             target="_blank"
             rel="noreferrer"
           >
-            <IconLinkedIn size={24} />
+            <IconLinkedIn size={22} />
             <span><strong>LinkedIn</strong><small>{PROFILE.linkedin}</small></span>
             <span className="sr-only">LinkedIn profile (opens in a new tab)</span>
             <IconArrow size={18} />

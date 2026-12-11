@@ -3,7 +3,6 @@ export default function About() {
     <section className="section section-anchor" id="about" aria-labelledby="about-title">
       <div className="container">
         <div className="section-heading">
-          <p className="eyebrow">01 / About</p>
           <h2 id="about-title">Building, testing, and learning in public.</h2>
         </div>
         <div className="about-grid">
@@ -15,22 +14,22 @@ export default function About() {
             </p>
             <p>
               I care about clear documentation, automated tests, and honest scope. Recently I have
-              been expanding into Python data analysis and explainable NLP — building small,
+              been expanding into Python data analysis and explainable NLP, building small,
               useful tools rather than claiming capabilities I have not configured.
             </p>
           </div>
           <ul className="about-points">
             <li>
-              <span className="point-index">01</span>
-              <div><strong>Full-stack development</strong><p>Interfaces, APIs, databases, and authentication in cohesive projects.</p></div>
+              <strong>Full-stack development</strong>
+              <p>Interfaces, APIs, databases, and authentication in cohesive projects.</p>
             </li>
             <li>
-              <span className="point-index">02</span>
-              <div><strong>Python and machine learning</strong><p>pandas, NumPy, scikit-learn, and rule-based NLP applied to local tools.</p></div>
+              <strong>Python and machine learning</strong>
+              <p>pandas, NumPy, scikit-learn, and rule-based NLP applied to local tools.</p>
             </li>
             <li>
-              <span className="point-index">03</span>
-              <div><strong>Quality habits</strong><p>Tests, accessibility checks, production builds, and reproducible setup notes.</p></div>
+              <strong>Quality habits</strong>
+              <p>Tests, accessibility checks, production builds, and reproducible setup notes.</p>
             </li>
           </ul>
         </div>

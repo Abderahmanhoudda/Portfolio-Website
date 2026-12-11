@@ -45,6 +45,15 @@ test('homepage renders accurate content and no console errors', async ({ page })
   await expect(page.getByRole('heading', { name: 'Four projects, built end to end.' })).toBeVisible()
   await expect(page.locator('.project-card')).toHaveCount(4)
   await expect(page.getByText('Local MVP', { exact: true })).toBeVisible()
+  await page.getByRole('tablist', { name: 'Filter projects by category' }).getByRole('tab', { name: /Full-Stack/ }).click()
+  await expect(page.locator('.project-card')).toHaveCount(2)
+  await page.getByRole('tablist', { name: 'Filter projects by category' }).getByRole('tab', { name: /All/ }).click()
+  await expect(page.locator('.project-card')).toHaveCount(4)
+
+  await page.getByRole('button', { name: 'Inspect TaskFlow screenshot preview' }).click()
+  await expect(page.getByRole('dialog')).toBeVisible()
+  await page.keyboard.press('Escape')
+  await expect(page.getByRole('dialog')).toBeHidden()
   expect(errors).toEqual([])
 })
 
@@ -54,9 +63,9 @@ test('navigation and external links work', async ({ page }) => {
   await expect(page).toHaveURL(/#projects$/)
   await expect(page.getByRole('heading', { name: 'Four projects, built end to end.' })).toBeInViewport()
 
-  const github = page.getByRole('link', { name: /View TaskFlow on GitHub/ })
+  const github = page.getByRole('link', { name: /View repository — TaskFlow on GitHub/ })
   await expect(github).toHaveAttribute('href', 'https://github.com/Abderahmanhoudda/TaskFlow')
-  await expect(page.getByRole('link', { name: /View ML Insights on GitHub/ })).toHaveAttribute(
+  await expect(page.getByRole('link', { name: /View repository — ML Insights on GitHub/ })).toHaveAttribute(
     'href',
     'https://github.com/Abderahmanhoudda/ML-Insights'
   )

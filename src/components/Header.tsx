@@ -7,6 +7,7 @@ type SectionId = (typeof NAV_ITEMS)[number]['id']
 export default function Header() {
   const [active, setActive] = useState<SectionId>('home')
   const [open, setOpen] = useState(false)
+  const [scrolled, setScrolled] = useState(false)
 
   useEffect(() => {
     const sections = NAV_ITEMS.map((item) => document.getElementById(item.id)).filter(
@@ -23,6 +24,13 @@ export default function Header() {
     )
     sections.forEach((section) => observer.observe(section))
     return () => observer.disconnect()
+  }, [])
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 12)
+    onScroll()
+    window.addEventListener('scroll', onScroll, { passive: true })
+    return () => window.removeEventListener('scroll', onScroll)
   }, [])
 
   useEffect(() => {
@@ -51,7 +59,7 @@ export default function Header() {
   )
 
   return (
-    <header className="site-header">
+    <header className={`site-header${scrolled ? ' site-header--scrolled' : ''}`}>
       <div className="container header-inner">
         <a className="brand" href="#home">
           <span className="brand-mark" aria-hidden="true">AH</span>

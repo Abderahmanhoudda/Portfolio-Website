@@ -1,36 +1,42 @@
-/* Portfolio design tokens — midnight editorial technology. */
+/* Portfolio design tokens — midnight architectural editorial. */
 
 :root {
   /* Surfaces */
-  --bg: #080b14;
-  --bg-soft: #0b1020;
-  --surface: #111829;
-  --surface-2: #151e33;
-  --surface-3: #1a2440;
-  --border: #24304a;
-  --border-strong: #344260;
+  --bg: #090c12;
+  --bg-soft: #0e131d;
+  --surface: #121824;
+  --surface-2: #182030;
+  --border: rgba(226, 232, 240, 0.1);
+  --border-strong: rgba(226, 232, 240, 0.22);
 
   /* Text */
-  --text: #f8fafc;
-  --muted: #9aa8bd;
+  --text: #f4f7fb;
   --text-dim: #cbd5e1;
+  --muted: #94a3b8;
 
-  /* Accents */
-  --accent: #4f8cff;
-  --accent-2: #8b5cf6;
+  /* Accent */
+  --accent: #38bdf8;
+  --accent-hover: #7dd3fc;
+  --accent-ink: #06131f;
+  --accent-soft: rgba(56, 189, 248, 0.12);
   --success: #34d399;
-  --focus: #93c5fd;
+  --focus: #7dd3fc;
 
-  /* Typography */
-  --font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
-  --font-display: 'Space Grotesk', var(--font-sans);
-  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  /* Typography — max 2 families */
+  --font-display: 'Bricolage Grotesque', system-ui, -apple-system, sans-serif;
+  --font-sans: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  /* Type scale below hero (3 body tiers + h2) */
+  --text-heading: 2.35rem;
+  --text-subhead: 1.25rem;
+  --text-body: 1rem;
+  --text-sm: 0.875rem;
 
   /* Layout */
-  --container: 1160px;
-  --header-h: 72px;
+  --container: 1140px;
+  --header-h: 68px;
 
-  /* Spacing */
+  /* Spacing (4px / 8px scale) */
   --sp-1: 4px;
   --sp-2: 8px;
   --sp-3: 12px;
@@ -39,17 +45,16 @@
   --sp-6: 32px;
   --sp-7: 48px;
   --sp-8: 64px;
-  --sp-9: 96px;
+  --sp-9: 84px;
 
   /* Shape */
   --radius-sm: 8px;
-  --radius: 14px;
-  --radius-lg: 20px;
-  --radius-xl: 28px;
-  --shadow-sm: 0 8px 24px rgba(0, 0, 0, 0.22);
-  --shadow-md: 0 18px 46px rgba(0, 0, 0, 0.3);
+  --radius: 12px;
+  --radius-lg: 18px;
+  --shadow-sm: 0 8px 24px rgba(0, 0, 0, 0.24);
+  --shadow-md: 0 20px 44px rgba(0, 0, 0, 0.36);
 
   /* Motion */
-  --speed: 220ms;
-  --ease: cubic-bezier(0.2, 0.7, 0.3, 1);
+  --speed: 180ms;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
 }

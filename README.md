@@ -15,10 +15,10 @@ Real screenshots captured from the running site:
 ## Sections
 
 - **Navigation** — AH monogram, Home / About / Skills / Projects / Contact, active section state, responsive mobile menu with Escape support.
-- **Hero** — name, real role, concise introduction, View Projects and Contact Me CTAs, GitHub and LinkedIn links, and a decorative technology orbit. No fabricated terminal output or statistics.
+- **Hero** — name, real role, concise introduction, primary View Projects CTA, social links, and an interactive featured-project preview switcher. No fabricated terminal output or statistics.
 - **About** — an honest summary of full-stack work, Python/ML interests, and learning through implementation and testing.
-- **Skills** — Frontend, Backend, Databases, AI & Machine Learning, and Tools & Workflow. No proficiency percentages.
-- **Projects** — four cards with real screenshots, stack, features, status and repository links where published.
+- **Skills** — hairline capabilities matrix covering Frontend, Backend, Databases, AI & Machine Learning, and Tools & Workflow. No proficiency percentages.
+- **Projects** — balanced 2×2 grid with category filters (All, Full-Stack, AI & ML), real screenshots, inline status labels, repository links where published, and a native light-dismiss `<dialog>` preview modal.
 - **Learning Journey** — five stages without invented dates.
 - **Contact** — direct GitHub and LinkedIn links. No contact form because no verified submission endpoint exists.
 - **Footer** — name, role, navigation, social links, and a dynamically generated copyright year.
@@ -52,9 +52,9 @@ Highlighted verified details:
 
 ## Design system
 
-The shipped identity, tokens, component patterns, accessibility rules and architecture are documented in [`MASTER.md`](MASTER.md) and in [`design-system/abde-rahman-portfolio/MASTER.md`](design-system/abde-rahman-portfolio/MASTER.md).
+The shipped identity, tokens, component patterns, and accessibility rules are documented in [`DESIGN.md`](DESIGN.md) (validated by `@google/design.md lint`) alongside [`MASTER.md`](MASTER.md).
 
-It is a distinct midnight editorial technology design: deep navy/charcoal base, electric blue and violet accents, Space Grotesk headings, Inter body text, JetBrains Mono labels, subtle ambient light, and restrained motion.
+It uses a midnight architectural editorial palette (`#090c12` canvas, `#121824` surface, `#38bdf8` accent), **Bricolage Grotesque** display headings, and **IBM Plex Sans** body text with `tabular-nums`.
 
 ## Installation
 
@@ -108,7 +108,5 @@ Project screenshots were copied and resized from the source projects' own `scree
 ## Git and deployment
 
 - Repository: [Abderahmanhoudda/Portfolio-Website](https://github.com/Abderahmanhoudda/Portfolio-Website)
-- Production branch: `main`
-- Public deployment: [https://portfolio-website-five-blush-74.vercel.app](https://portfolio-website-five-blush-74.vercel.app)
-- Hosting: Vercel Hobby (free)
-- Automatic deployments from `main` are enabled.
+- Branch: `main`
+- Public deployment (Contabo): [https://abderahman.91-230-110-187.sslip.io](https://abderahman.91-230-110-187.sslip.io)
