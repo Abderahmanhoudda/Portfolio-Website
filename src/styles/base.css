@@ -75,7 +75,7 @@ ol {
 }
 
 ::selection {
-  background: rgba(245, 158, 11, 0.25);
+  background: rgba(16, 185, 129, 0.25);
   color: var(--text);
 }
 

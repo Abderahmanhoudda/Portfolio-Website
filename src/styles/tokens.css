@@ -1,31 +1,31 @@
-/* Portfolio design tokens — Nocturne architectural dark (Poppins + Geist Mono). */
+/* Portfolio design tokens — Obsidian & Emerald Tech (Geist + Geist Mono). */
 
 :root {
   /* Surfaces */
-  --bg: #000000;
-  --bg-soft: #0c0c0d;
-  --surface: #181818;
-  --surface-2: #1f1f1f;
-  --border: #272727;
-  --border-strong: #313131;
+  --bg: #090d0c;
+  --bg-soft: #0e1412;
+  --surface: #111614;
+  --surface-2: #171d1a;
+  --border: #222b27;
+  --border-strong: #2f3b35;
 
   /* Text */
-  --text: #ffffff;
-  --text-dim: #d4d4d4;
-  --muted: #a3a3a3;
+  --text: #f8fafc;
+  --text-dim: #d1d5db;
+  --muted: #9ca3af;
 
-  /* Accent (warm amber architectural highlight) */
-  --accent: #f59e0b;
-  --accent-hover: #d97706;
-  --accent-ink: #09090b;
-  --accent-text: #fbbf24;
-  --accent-soft: rgba(245, 158, 11, 0.14);
+  /* Accent (Supabase-inspired emerald & cyan tech highlight) */
+  --accent: #10b981;
+  --accent-hover: #34d399;
+  --accent-ink: #052e16;
+  --accent-text: #34d399;
+  --accent-soft: rgba(16, 185, 129, 0.14);
   --success: #34d399;
-  --focus: #fbbf24;
+  --focus: #34d399;
 
   /* Typography */
-  --font-display: 'Poppins', system-ui, -apple-system, sans-serif;
-  --font-sans: 'Poppins', system-ui, -apple-system, sans-serif;
+  --font-display: 'Geist', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Geist', system-ui, -apple-system, sans-serif;
   --font-mono: 'Geist Mono', ui-monospace, monospace;
 
   /* Tailwind scale steps */

@@ -53,7 +53,7 @@ main {
   min-height: var(--header-h);
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
-  background: rgba(24, 24, 24, 0.84);
+  background: rgba(17, 22, 20, 0.84);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
   transition: border-color var(--speed) var(--ease), background-color var(--speed) var(--ease), box-shadow var(--speed) var(--ease);
@@ -61,7 +61,7 @@ main {
 
 .site-header--scrolled {
   border-color: var(--border-strong);
-  background: rgba(24, 24, 24, 0.96);
+  background: rgba(17, 22, 20, 0.96);
   box-shadow: 0 12px 32px rgba(0, 0, 0, 0.55);
 }
 
@@ -165,7 +165,7 @@ main {
   display: none;
   padding: var(--sp-3) 24px var(--sp-4);
   border-top: 1px solid var(--border);
-  background: rgba(24, 24, 24, 0.98);
+  background: rgba(17, 22, 20, 0.98);
   border-bottom-left-radius: var(--radius-lg);
   border-bottom-right-radius: var(--radius-lg);
 }
