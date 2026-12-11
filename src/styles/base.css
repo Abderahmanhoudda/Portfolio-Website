@@ -12,7 +12,7 @@ html {
   -webkit-text-size-adjust: 100%;
   scroll-behavior: smooth;
   color-scheme: dark;
-  scrollbar-color: rgba(148, 163, 184, 0.32) var(--bg);
+  scrollbar-color: #313131 var(--bg);
 }
 
 body {
@@ -75,7 +75,7 @@ ol {
 }
 
 ::selection {
-  background: rgba(56, 189, 248, 0.28);
+  background: rgba(245, 158, 11, 0.25);
   color: var(--text);
 }
 

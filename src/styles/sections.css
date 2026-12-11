@@ -1,18 +1,21 @@
-/* Hero — artifact-led Experience composition */
+/* Hero — Full-width Editorial Masthead + Showcase Stage */
 .hero {
-  padding-block: clamp(40px, 6vw, 76px);
+  padding-block: clamp(36px, 5vw, 64px);
 }
 
 .hero-layout {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
-  align-items: center;
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--sp-7);
 }
 
+.hero-copy {
+  max-width: 780px;
+}
+
 .hero h1 {
-  font-size: clamp(2.25rem, 5vw, 3.75rem);
-  line-height: 1;
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  line-height: 1.04;
   letter-spacing: -0.03em;
   background: linear-gradient(90deg, #ffffff 0%, #9b9b9b 100%);
   -webkit-background-clip: text;
@@ -34,7 +37,7 @@
 }
 
 .tagline-word {
-  opacity: 0.44;
+  opacity: 0.56;
   transition: opacity var(--speed-move) var(--ease);
 }
 
@@ -46,7 +49,7 @@
   margin-top: var(--sp-3);
   font-size: var(--text-subhead);
   font-weight: 500;
-  color: var(--accent);
+  color: var(--accent-text);
 }
 
 .hero-intro {
@@ -137,7 +140,7 @@
 
 .showcase-tab:hover {
   color: var(--text);
-  background: rgba(255, 255, 255, 0.03);
+  background: rgba(255, 255, 255, 0.05);
 }
 
 .showcase-tab[aria-selected='true'] {
@@ -213,8 +216,8 @@
 }
 
 .showcase-action:hover {
-  border-color: var(--accent);
-  color: var(--accent);
+  border-color: var(--accent-text);
+  color: var(--accent-text);
 }
 
 /* About */

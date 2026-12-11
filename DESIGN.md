@@ -1,11 +1,11 @@
 ---
 version: alpha
 name: Abde-Rahman Portfolio
-description: Neutral dark architectural system with Manrope typography, flat surfaces, and hero text gradient.
+description: Nocturne architectural dark editorial design system with Poppins display typography, Geist Mono metadata, and warm amber #F59E0B accent on #000000/#181818 surfaces.
 colors:
-  primary: "#3ab4e8"
+  primary: "#f59e0b"
   background: "#000000"
-  background-soft: "#181818"
+  background-soft: "#111111"
   surface: "#181818"
   surface-alt: "#1f1f1f"
   border: "#272727"
@@ -13,36 +13,36 @@ colors:
   text-primary: "#ffffff"
   text-secondary: "#d4d4d4"
   text-muted: "#a3a3a3"
-  accent: "#3ab4e8"
-  accent-ink: "#000000"
+  accent: "#fbbf24"
+  accent-ink: "#09090b"
   success: "#34d399"
-  focus: "#67c5ed"
+  focus: "#fbbf24"
 typography:
   h1:
-    fontFamily: Manrope
-    fontSize: 3.75rem
+    fontFamily: Poppins
+    fontSize: 4.5rem
     fontWeight: 700
     lineHeight: 1
-    letterSpacing: -0.03em
+    letterSpacing: -0.035em
   h2:
-    fontFamily: Manrope
+    fontFamily: Poppins
     fontSize: 2.25rem
     fontWeight: 600
     lineHeight: 1.11
     letterSpacing: -0.025em
   h3:
-    fontFamily: Manrope
+    fontFamily: Poppins
     fontSize: 1.25rem
     fontWeight: 600
     lineHeight: 1.4
     letterSpacing: -0.015em
   body-md:
-    fontFamily: Manrope
+    fontFamily: Poppins
     fontSize: 1rem
     fontWeight: 400
     lineHeight: 1.5
   body-sm:
-    fontFamily: Manrope
+    fontFamily: Poppins
     fontSize: 0.875rem
     fontWeight: 400
     lineHeight: 1.43
@@ -62,12 +62,4 @@ spacing:
 
 ## Overview
 
-**Surface Mode:** Experience + Persuade. Pure `#000000` canvas and `#181818` elevated surfaces paired with single typeface **Manrope**, floating translucent navigation, and a word-by-word scroll-revealed engineering tagline.
-
-## Colors
-
-Flat neutral dark palette (`#000000`, `#181818`, `#1f1f1f`, `#272727`, `#313131`) with a single restrained sky accent (`#3ab4e8`, saturation `< 80%`) and `#FFFFFF -> #9B9B9B` gradient reserved strictly for the hero `<h1>` text.
-
-## Typography
-
-Single typeface **Manrope** across Tailwind scale steps (`14px`, `16px`, `20px`, `36px`, `60px`), `tabular-nums`, `text-wrap: balance` on headings, and `text-wrap: pretty` on body copy.
+**Surface Mode:** Experience + Persuade. Warm architectural paper (`#f6f5f1`) paired with pure white (`#ffffff`) showcase frames, floating frosted navigation, a full-width editorial hero masthead above the interactive showcase stage, and cobalt architectural ink (`#0f52ba`).

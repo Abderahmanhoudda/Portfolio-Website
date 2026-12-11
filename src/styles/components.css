@@ -28,18 +28,32 @@
   background: var(--accent-hover);
 }
 
-/* Skills matrix (balanced hairline rows, zero pill-cloud or orphan card) */
+/* Skills matrix (2-column architectural Bento grid) */
 .skills-matrix {
-  border-top: 1px solid var(--border);
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--sp-5);
+}
+
+@media (max-width: 720px) {
+  .skills-matrix {
+    grid-template-columns: 1fr;
+  }
 }
 
 .skill-row {
-  display: grid;
-  grid-template-columns: minmax(220px, 0.36fr) minmax(0, 1fr);
-  align-items: baseline;
-  gap: var(--sp-5);
-  padding-block: var(--sp-4);
-  border-bottom: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-4);
+  padding: var(--sp-5);
+  border-radius: var(--radius);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  transition: border-color var(--speed) var(--ease);
+}
+
+.skill-row:hover {
+  border-color: var(--border-strong);
 }
 
 .skill-row__label {
@@ -51,13 +65,13 @@
 .skill-row__icon {
   display: inline-grid;
   place-items: center;
-  width: 34px;
-  height: 34px;
+  width: 36px;
+  height: 36px;
   flex-shrink: 0;
   border-radius: var(--radius-sm);
-  background: var(--surface);
-  border: 1px solid var(--border);
-  color: var(--accent);
+  background: var(--surface-2);
+  border: 1px solid var(--border-strong);
+  color: var(--accent-text);
 }
 
 .skill-row h3 {
@@ -67,18 +81,17 @@
 .skill-items {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px 18px;
+  gap: 8px;
 }
 
 .skill-items li {
+  padding: 4px 10px;
+  border-radius: var(--radius-sm);
+  background: var(--surface-2);
+  border: 1px solid var(--border);
   color: var(--text-dim);
-  font-size: var(--text-body);
-}
-
-.skill-items li:not(:last-child)::after {
-  content: '·';
-  margin-inline-start: 18px;
-  color: var(--border-strong);
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
 }
 
 /* Projects header & accessible filter tabs */
@@ -194,9 +207,9 @@
   gap: 6px;
   padding: 6px 10px;
   border-radius: var(--radius-sm);
-  background: rgba(9, 12, 18, 0.84);
-  border: 1px solid var(--border-strong);
-  color: var(--text);
+  background: rgba(17, 17, 17, 0.88);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  color: #ffffff;
   font-size: var(--text-sm);
   font-weight: 500;
   opacity: 0;
@@ -367,7 +380,7 @@
 }
 
 .project-dialog::backdrop {
-  background: rgba(5, 8, 13, 0.78);
+  background: rgba(17, 17, 17, 0.62);
   backdrop-filter: blur(4px);
 }
 
